@@ -75,3 +75,7 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+# Python virtualenv
+.venv
+chess/models
+__pycache__
